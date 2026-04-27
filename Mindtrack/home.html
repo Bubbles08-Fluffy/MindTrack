@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>MindTrack - Home</title>
+</head>
+<body>
+  <div class="wrap">
+    <!-- Shared navigation: reused across pages for a consistent layout. -->
+    <nav class="navBar card">
+      <div class="navBrand">MindTrack</div>
+      <div class="navLinks">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a id="navAuthLink" href="login.html">Login</a>
+        <button id="navLogoutBtn" class="ghost smallBtn">Logout</button>
+      </div>
+    </nav>
+
+    <!-- Landing section: This page welcomes the user. -->
+    <section class="hero card landingHero">
+      <div class="heroText">
+        <p class="eyebrow">Welcome to MindTrack</p>
+        <h1>Check in with yourself, one entry at a time.</h1>
+        <p class="sub heroSub">
+          A calm journaling space made for tracking your mood, saving your thoughts,
+          and noticing emotional patterns over time.
+        </p>
+
+        <div class="heroActions">
+          <a id="heroAuthBtn" class="linkBtn" href="login.html">Start Journaling</a>
+          <a class="linkBtn ghostLink" href="about.html">View Project Details</a>
+        </div>
+
+        <p id="userLabel" class="small introNote">Private reflections saved on your device.</p>
+      </div>
+
+      <div class="phonePreview">
+        <div class="previewTop">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="previewMood">🙂</div>
+        <h2>Today’s Check-In</h2>
+        <p>How are you feeling today?</p>
+        <div class="previewLine wide"></div>
+        <div class="previewLine"></div>
+        <div class="previewButton">Save Reflection</div>
+      </div>
+    </section>
+
+    <!-- Home page quick prompts: pretty, user-focused, and different from About page. -->
+    <section class="threeCol promptGrid">
+      <div class="card promptCard">
+        <div class="promptIcon">🌤️</div>
+        <h2>Start Simple</h2>
+        <p class="subBlock">Choose a mood number and write one honest sentence about your day.</p>
+      </div>
+
+      <div class="card promptCard">
+        <div class="promptIcon">📝</div>
+        <h2>Reflect Gently</h2>
+        <p class="subBlock">Use the journal space to notice what helped, what felt heavy, or what stood out.</p>
+      </div>
+
+      <div class="card promptCard">
+        <div class="promptIcon">🔎</div>
+        <h2>Look Back</h2>
+        <p class="subBlock">Return to your history to search entries and filter by mood when you want to review patterns.</p>
+      </div>
+    </section>
+
+    <footer class="foot">
+      Prototype UI for SDLC project • No clinical advice • Not a crisis tool
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

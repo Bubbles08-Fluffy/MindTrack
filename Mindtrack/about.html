@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>MindTrack - About</title>
+</head>
+<body>
+  <div class="wrap">
+    <!-- Shared navigation: same layout across pages. -->
+    <nav class="navBar card">
+      <div class="navBrand">MindTrack</div>
+      <div class="navLinks">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a id="navAuthLink" href="login.html">Login</a>
+        <button id="navLogoutBtn" class="ghost smallBtn">Logout</button>
+      </div>
+    </nav>
+
+    <header class="top pageIntro">
+      <div>
+        <h1>About MindTrack</h1>
+        <p class="sub">Project summary, features, and design purpose</p>
+      </div>
+    </header>
+
+    <!-- About content: explains purpose, features, and storage. -->
+    <section class="threeCol aboutGrid">
+      <div class="card">
+        <h2>Purpose</h2>
+        <p class="subBlock">MindTrack is a front-end web application prototype that gives users a private place to record daily journal entries and track their mood on a scale from 1 to 10.</p>
+      </div>
+
+      <div class="card">
+        <h2>Core Features</h2>
+        <p class="subBlock">Users can sign up, log in, save entries, review recent entries on the dashboard, search journal history, and filter entries by mood level.</p>
+      </div>
+
+      <div class="card">
+        <h2>Storage</h2>
+        <p class="subBlock">The application uses localStorage to save user accounts, keep a current session, and store journal entries after the page reloads.</p>
+      </div>
+    </section>
+
+    <section class="grid aboutDetails">
+      <div class="card">
+        <h2>Technical Highlights</h2>
+        <ul class="cleanList">
+          <li>Built with HTML, CSS, and JavaScript</li>
+          <li>Uses an Entry class to model journal data</li>
+          <li>Uses event listeners for clicks and input changes</li>
+          <li>Uses regular expressions to validate login data</li>
+          <li>Uses fetch() to load a quote API on the dashboard</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Important Note</h2>
+        <p class="subBlock">MindTrack is a student prototype for a software development class. It is designed for personal journaling and self-reflection only. It does not provide medical advice, diagnosis, or emergency support.</p>
+        <a class="linkBtn" href="login.html">Go to Login</a>
+      </div>
+    </section>
+
+    <footer class="foot">
+      Prototype UI for SDLC project • No clinical advice • Not a crisis tool
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

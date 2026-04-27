@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>MindTrack - Dashboard</title>
+</head>
+<body>
+  <div class="wrap">
+    <!-- Shared navigation: same layout across pages. -->
+    <nav class="navBar card">
+      <div class="navBrand">MindTrack</div>
+      <div class="navLinks">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a id="navAuthLink" href="dashboard.html">Dashboard</a>
+        <button id="navLogoutBtn" class="ghost smallBtn">Logout</button>
+      </div>
+    </nav>
+
+    <header class="top">
+      <div>
+        <h1>MindTrack</h1>
+        <p class="sub">A simple mood + journal space (prototype)</p>
+      </div>
+
+      <div class="topActions">
+        <div class="badge">Private • Saved on device</div>
+        <button id="logoutBtn" class="ghost smallBtn">Logout</button>
+      </div>
+    </header>
+
+    <!-- API section: app.js fills this with a quote from DummyJSON using fetch(). -->
+    <section class="quoteCard card">
+      <div class="between">
+        <h2>Daily Quote</h2>
+        <span class="small">API with fetch()</span>
+      </div>
+      <p id="quoteText" class="quoteText">Loading daily encouragement...</p>
+      <p id="quoteAuthor" class="quoteAuthor"></p>
+    </section>
+
+    <!-- Main business logic: save mood/journal entries and display recent entries. -->
+    <section class="grid">
+      <div class="card">
+        <h2>New Entry</h2>
+
+        <div class="moodRow">
+          <label class="label">Mood</label>
+          <div class="moodChip" id="moodChip">🙂</div>
+        </div>
+
+        <input id="mood" type="number" min="1" max="10" value="5" />
+
+        <label class="label">Journal</label>
+        <textarea id="text" rows="6" placeholder="What's going on today?"></textarea>
+
+        <div class="btnRow">
+          <button id="saveBtn">Save Entry</button>
+          <button id="historyBtn" class="ghost">Past Entries</button>
+        </div>
+
+        <p id="entryMsg" class="msg"></p>
+
+        <div class="tip">
+          Tip: Keep it short. Even 2-3 sentences counts.
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="between">
+          <h2>Recent Entries</h2>
+          <span id="countLabel" class="small"></span>
+        </div>
+
+        <div id="list" class="list"></div>
+      </div>
+    </section>
+
+    <footer class="foot">
+      Prototype UI for SDLC project • No clinical advice • Not a crisis tool
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
